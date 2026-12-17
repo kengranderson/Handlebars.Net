@@ -31,7 +31,7 @@
 
   <PropertyGroup>
     <Authors>Rex Morgan</Authors>
-    <Copyright>Copyright © 2014-2020 Rex Morgan</Copyright>
+    <Copyright>© 2026 Rex Morgan</Copyright>
     <Description>Blistering-fast Handlebars.js templates in your .NET application.</Description>
     <PackageIcon>hbnet-icon.png</PackageIcon>
     <PackageId>Handlebars.Net</PackageId>
